@@ -1,0 +1,101 @@
+# ==============================================================================
+# VitalSync (prodesk-capstone-VitalSync) — .gitignore
+# Scope: Planning/Documentation phase + future React/Vite + Spring Boot 3 stack
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# Environment Variables & Secrets (NEVER commit credentials or keys)
+# ------------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+*.crt
+secrets/
+application-local.yml
+application-local.properties
+application-secrets.yml
+
+# ------------------------------------------------------------------------------
+# Operating System Files
+# ------------------------------------------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ------------------------------------------------------------------------------
+# IDEs & Editors
+# ------------------------------------------------------------------------------
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.example.json
+.settings/
+.project
+.classpath
+.factorypath
+.sts4-cache/
+*.swp
+*.swo
+*~
+
+# ------------------------------------------------------------------------------
+# Java / Maven / Spring Boot (Prepared for Sprints 14–17)
+# ------------------------------------------------------------------------------
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+hs_err_pid*
+replay_pid*
+.mvn/wrapper/maven-wrapper.jar
+logs/
+*.log
+
+# ------------------------------------------------------------------------------
+# Node.js / React / Vite / TypeScript (Prepared for Sprints 14–17)
+# ------------------------------------------------------------------------------
+node_modules/
+dist/
+dist-ssr/
+build/
+coverage/
+*.local
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.eslintcache
+.vite/
+
+# ------------------------------------------------------------------------------
+# Docker & Local Runtime Data
+# ------------------------------------------------------------------------------
+docker-compose.override.yml
+.docker/
+mysql-data/
+
+# ------------------------------------------------------------------------------
+# Temporary Diagrams / Draft Exports
+# ------------------------------------------------------------------------------
+*.tmp
+*.bak
+*.bkp
+*.drawio.bkp
+~$*
